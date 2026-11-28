@@ -25,6 +25,14 @@ Helping founders, agencies, and teams ship **production-ready AI workflows, SaaS
 
 ---
 
+## How I Work / 合作方式
+
+- **Fast Delivery / 交付周期**：Most MVPs & custom internal tools ship in **1–3 weeks** with weekly playable demos. / 常规 MVP 与企业内部工具通常 **1–3 周**交付，每周提供可交互演示进度。
+- **Milestone Payments / 付款方式**：Transparent **milestone-based payments** (e.g. kickoff deposit → demo sign-off → final handover) via Wise, Payoneer, or bank transfer. / 支持**按阶段里程碑付款**（定金启动 → 演示验收 → 尾款交付），降低双方风险。
+- **Full Ownership & Warranty / 交付保障**：You receive **100% source code ownership**, deployment docs, and **14–30 days of free post-launch bug fixes**. / 交付**完整源码与部署文档**，附带 **14–30 天免费 Bug 修复**保障。
+
+---
+
 ## Contact / 联系方式
 
 Available for freelance projects, MVP sprints, and technical consulting.  
