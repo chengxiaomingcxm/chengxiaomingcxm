@@ -37,6 +37,3 @@ Helping founders, agencies, and teams ship **production-ready AI workflows, SaaS
 
 Available for freelance projects, MVP sprints, and technical consulting.  
 欢迎咨询项目报价、排期或定制需求：
-
-- **Email / 邮箱**: [blackcctv@icloud.com](mailto:blackcctv@icloud.com)
-- **Telegram**: [@XiaoMing_Cheng](https://t.me/XiaoMing_Cheng)
