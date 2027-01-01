@@ -1,39 +1,31 @@
-# Hi, I'm Xiaoming (chengxiaomingcxm) 👋
+# Hi, I'm Chengming Miao 👋
 
-**Full-Stack, AI Workflow & Native iOS Independent Developer**  
-Helping founders, agencies, and teams ship **production-ready AI workflows, SaaS MVPs, internal business tools, and native iOS apps** — fast, secure, and maintainable.
-
-全栈 / AI 工作流 / 原生 iOS 独立开发者。专注为企业与创业团队快速交付**生产级 AI 文档自动化、SaaS MVP、内部管理系统及原生 iOS 应用**。
+**UI/UX Designer & Design Engineer**  
+I design and ship AI workflows, high-density web applications, and native iOS products — owning user flows, visual hierarchy, interface copy, and production code in **React, Next.js, TypeScript, and SwiftUI**.
 
 ---
 
-## Featured Demos / 代表演示项目
+## Selected Shipped Projects
 
-| Project | What It Does | Tech Stack |
+| Project | Highlights | Stack |
 | --- | --- | --- |
-| **[DocPulse AI](https://github.com/chengxiaomingcxm/Docpulse-AI)** ([Live Demo](https://docpulse-ai-production.up.railway.app/)) | Enterprise AI document extraction & human-in-the-loop Diff review workbench (bounding-box grounding, Excel/ERP Webhook export, ROI analytics).<br>企业级 AI 智能单据提取与人工 Diff 复核工作台（PDF 框选溯源、Excel/ERP 推送、ROI 统计）。 | React 19, TypeScript, Python FastAPI, Gemini Vision, DeepSeek, Docker |
-| **[ClientFlow](https://github.com/chengxiaomingcxm/clientflow)** ([Live Demo](https://clientflow-nine-xi.vercel.app/demo)) | AI-assisted multi-tenant CRM & project management SaaS turning unstructured client briefs into structured clients, projects, tasks & revenue dashboards.<br>AI 驱动的多租户 CRM 与项目管理 SaaS，一键将非结构化客户需求转化为项目、任务与营收看板。 | Next.js 16, TypeScript, Supabase (PostgreSQL RLS), OpenAI-Compatible LLMs |
-| **[US Stock Ledger](https://github.com/chengxiaomingcxm/us-stock-ledger)** | Privacy-first native iOS portfolio tracker with weighted-average cost, cash ledger reconciliation, daily-return calendar & HSBC PDF statement import.<br>隐私优先的原生 iOS 美股账本：加权成本、现金流对账、每日收益日历与汇丰 PDF 结单导入。 | Swift, SwiftUI, PDFKit, Local-First JSON |
+| **[DocPulse AI](https://github.com/chengxiaomingcxm/Docpulse-AI)** · [Live Demo](https://docpulse.chengxiaoming.dev/?lang=en) | Split-screen AI document review & Q&A workbench with visual PDF bounding-box grounding, clickable cross-page citations, explicit refusal states when evidence is missing, inline human Diff trails, and approval locks. | React 19, TypeScript, Tailwind v4, Python FastAPI, Multimodal LLMs, Docker |
+| **[ClientFlow](https://github.com/chengxiaomingcxm/clientflow)** · [Interactive Demo](https://clientflow.chengxiaoming.dev/demo) | AI brief-to-scope intake & multi-tenant CRM SaaS turning unstructured client briefs into editable scope, quotes, and tasks — featuring source provenance badges (*From Brief / AI Suggested / To Confirm*), 4-role RBAC, dark mode, and EN/ZH UI. | Next.js 16, TypeScript, Supabase (PostgreSQL RLS), Stripe |
+| **[FitClip](https://github.com/chengxiaomingcxm/FitClip)** · [Showcase](https://chengxiaoming.dev) | Offline-first native iOS video compressor built around sharing destinations (Discord 9.4 MB safety margin, WeChat, Email, custom 2–200 MB) with capture-date/GPS preservation and automated Xcode simulator CI. | Swift, SwiftUI, AVFoundation, VideoToolbox |
+| **[US Stock Ledger](https://github.com/chengxiaomingcxm/us-stock-ledger)** · [Release v1.2.0](https://github.com/chengxiaomingcxm/us-stock-ledger/releases/tag/native-v1.2.0) | Local-first iPhone portfolio tracker with weighted-average cost, daily-return P&L calendar, HSBC PDF / broker CSV import preview, Keychain-secured credentials, and a zero-risk preloaded sample ledger. | Swift, SwiftUI, PDFKit, Keychain |
 
 ---
 
-## Services / 承接业务
+## How I Design & Ship
 
-- **AI Document & Workflow Automation / AI 文档与业务自动化**：PDF/发票/合同/报关单结构化提取、人工复核工作台、ERP/Webhook 对接。
-- **SaaS MVP & Internal Tools / SaaS MVP 与企业内部系统**：多租户权限隔离（RLS）、AI 业务闭环、中英文双语界面、快速上线部署。
-- **Native iOS Apps / 原生 iOS 应用开发**：SwiftUI 原生体验、离线本地存储、复杂财务/数据解析与可视化。
-
----
-
-## How I Work / 合作方式
-
-- **Fast Delivery / 交付周期**：Most MVPs & custom internal tools ship in **1–3 weeks** with weekly playable demos. / 常规 MVP 与企业内部工具通常 **1–3 周**交付，每周提供可交互演示进度。
-- **Milestone Payments / 付款方式**：Transparent **milestone-based payments** (e.g. kickoff deposit → demo sign-off → final handover) via Wise, Payoneer, or bank transfer. / 支持**按阶段里程碑付款**（定金启动 → 演示验收 → 尾款交付），降低双方风险。
-- **Full Ownership & Warranty / 交付保障**：You receive **100% source code ownership**, deployment docs, and **14–30 days of free post-launch bug fixes**. / 交付**完整源码与部署文档**，附带 **14–30 天免费 Bug 修复**保障。
+- **Visual Craft & Systems**: Clear typographic hierarchy, high-contrast semantic color tokens, reusable components, and Apple Human Interface Guidelines for iOS.
+- **AI-Native Code Prototyping**: Prototyping and shipping real UI components with **Claude Code**, **Codex**, and **Cursor**, submitting clean pull requests with demos and changelogs.
+- **Verification Beyond Happy Paths**: Designing explicitly for AI uncertainty, missing evidence, permission locks, and edge cases — backed by **Vitest**, **Playwright**, and **GitHub Actions CI**.
 
 ---
 
-## Contact / 联系方式
+## Links & Contact
 
-Available for freelance projects, MVP sprints, and technical consulting.  
-欢迎咨询项目报价、排期或定制需求：
+- **Portfolio & HD Video Demos**: [chengxiaoming.dev](https://chengxiaoming.dev)
+- **Email**: [contact@chengxiaoming.dev](mailto:contact@chengxiaoming.dev)
+- **GitHub**: [github.com/chengxiaomingcxm](https://github.com/chengxiaomingcxm)
